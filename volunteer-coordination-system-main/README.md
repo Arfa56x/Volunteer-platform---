@@ -1,7 +1,7 @@
 ٧٧# 🧩 Volunteer Coordination Web App
 
 A Laravel-based web application designed to manage volunteers, tasks, and work locations, allowing an admin to efficiently assign volunteers to specific roles and workplaces.
-Developed as an individual final project for the university’s Web Development course.
+Developed as an individual final project for the university’s  Software Engineering course.
 
 ---
 
