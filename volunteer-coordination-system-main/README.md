@@ -1,4 +1,4 @@
-# 🧩 Volunteer Coordination Web App
+٧٧# 🧩 Volunteer Coordination Web App
 
 A Laravel-based web application designed to manage volunteers, tasks, and work locations, allowing an admin to efficiently assign volunteers to specific roles and workplaces.
 Developed as an individual final project for the university’s Web Development course.
@@ -181,19 +181,4 @@ resources/
 routes/
  ├── web.php
  └── api.php
-```
 
----
-
-## 🏆 Academic Context
-
-- **Course:** Web Development (Final Project)  
-- **Evaluation:** Assessed on functionality, Laravel implementation, and project organization  
-- **Result:** Achieved full mark (15/15)  
-- **Submission Date:** 27 June 2025
-
----
-
-## 👤 Author
-
-**Maryam Refaa Skaik**
